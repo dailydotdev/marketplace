@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "daily-feed-summary",
+  "version": "1.0.0",
+  "description": "Get a concise summary of your personalized daily.dev For You feed, with the main themes, the best posts to read, and links back to every source.",
+  "author": {
+    "name": "scorfix"
+  },
+  "homepage": "https://daily.dev/marketplace/A0VZJGs0w",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Daily Feed Summary",
+        "shortDescription": "Get a concise summary of...",
+        "longDescription": "Get a concise summary of your personalized daily.dev For You feed, with the main themes, the best posts to read, and links back to every source.",
+        "developerName": "scorfix",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://daily.dev/marketplace/A0VZJGs0w"
+      }
+    }
+  }
+}

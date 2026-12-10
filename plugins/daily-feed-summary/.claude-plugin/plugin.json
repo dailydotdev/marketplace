@@ -1,0 +1,15 @@
+{
+  "name": "daily-feed-summary",
+  "description": "Get a concise summary of your personalized daily.dev For You feed, with the main themes, the best posts to read, and links back to every source.",
+  "version": "1.0.0",
+  "author": {
+    "name": "scorfix"
+  },
+  "homepage": "https://daily.dev/marketplace/A0VZJGs0w",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ]
+}
