@@ -70,7 +70,7 @@ alias: <source.name>
 <url, or commentsPermalink if url is empty>
 ```
 
-Add one short, dry, Western-flavoured line about it if something stands out (bookmarked years ago, a 30-minute read, an outdated year in the title). Keep it kind; the joke is on the backlog, not the user.
+Add one short, dry, Western-flavored line about it if something stands out (bookmarked years ago, a 30-minute read, an outdated year in the title). Keep it kind; the joke is on the backlog, not the user.
 
 Then ask: **Spare it, or pull the trigger?**
 

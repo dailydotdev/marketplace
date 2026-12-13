@@ -31,7 +31,7 @@ Read today's date before you start. "Last 12 months" and "last two years" below 
 2. **Search with keywords, never sentences.** daily.dev search matches keywords: questions and long phrases return nothing, and the word `vs` adds noise. Use `getRecommendKeyword` (`GET /recommend/keyword?q=<terms>&limit=20&time=<range>`). Run at most six searches in total:
    1. `<a> <b>` with `time` all: the direct comparisons.
    2. `migrate <a> <b>` with `time` all: teams that moved, and in which direction.
-   3. `<a> <b>` with `time` year: what changed in the last 12 months, such as releases, licence and pricing changes, incidents and deprecations.
+   3. `<a> <b>` with `time` year: what changed in the last 12 months, such as releases, license and pricing changes, incidents and deprecations.
    4. If the user gave a priority word: `<a> <b> <priority word>` with `time` all.
    5. If the searches so far found fewer than two direct comparisons: `<a> <b> comparison` with `time` all, or `<a> <b> benchmark` when the priority is performance or latency.
    6. If the searches so far returned no posts at all: search each tool on its own (`<a>`, then `<b>`, `time` all, `limit` 10) to show the user what daily.dev has on each. These two count as one search toward the limit. Use them only for the "Not enough" answer, never for a verdict.
@@ -39,14 +39,14 @@ Read today's date before you start. "Last 12 months" and "last two years" below 
 3. **Keep only the posts that are about these tools.** Search results contain noise: a search for `bun node` also returns posts about compilers and IDEs, and a search for `kafka` returns posts that only use Kafka as plumbing. Keep a post only if its title or `summary` names at least one of the two tools and says something that matters for choosing between them. Put each kept post into one group:
    - **Comparison:** compares the two tools directly.
    - **Migration:** a team moved from one tool to the other. Note the direction. A vendor's migration feature is a Recent change, not a Migration.
-   - **Recent change:** a release, a licence or pricing change, an incident or a deprecation from the last 12 months.
+   - **Recent change:** a release, a license or pricing change, an incident or a deprecation from the last 12 months.
    - **Context:** experience with one of the tools that helps the choice.
 
    Drop everything else, including posts about the tools' ecosystems (registries, plugins, unrelated integrations) unless they change the choice. Also drop a post whose title matches but whose `summary` says nothing concrete about the tools: it cannot support a verdict. If more than ten posts are left, keep independent ones first, then migrations, then newer ones.
 
 4. **Mark who wrote each post.** Look at the domain of the article `url`, not at the daily.dev source name: a community feed often links to a vendor's own blog. Use one label:
    - **vendor:** the domain belongs to a company that makes or sells one of the two tools, a managed or commercial version of it, or a direct competitor of one of them. A community site or magazine run or funded by such a company counts as that company's site. For a tool run by a foundation, such as Apache Kafka, the companies that sell a managed or commercial version count as its vendors. If the post is a named customer's own story on a vendor's site, label it **vendor (customer story)**: it is real experience, but the vendor chose to publish it.
-   - **adjacent:** the domain belongs to a company that sells a product built around one or both tools, such as a hosting, CI, orchestration or monitoring platform. A consultancy is adjacent only when the article sells its own migration or service. Use an adjacent post's facts normally, and discount only conclusions that favour its own product.
+   - **adjacent:** the domain belongs to a company that sells a product built around one or both tools, such as a hosting, CI, orchestration or monitoring platform. A consultancy is adjacent only when the article sells its own migration or service. Use an adjacent post's facts normally, and discount only conclusions that favor its own product.
    - **independent:** anything else. If an independent site only repeats a vendor's announcement, label it **independent (vendor news)**. If an independent article reads like one vendor's argument, label it **independent (reads like vendor)**. Neither of these two counts as independent for the gate or for a strong verdict in step 6.
 
    Note each post's year from `publishedAt` or `createdAt`. If the `url` is a product or marketing page rather than an article, label it **vendor page** and write "undated" instead of a year.
@@ -55,9 +55,9 @@ Read today's date before you start. "Last 12 months" and "last two years" below 
 
    Use each post's `summary` as its content. Call `getPostsById` (`GET /posts/{id}`) only when a summary is empty. Do not open the articles themselves.
 
-6. **Weigh the evidence and decide.** Count independent posts above adjacent ones and adjacent above vendor. Count recent posts above old ones, and migration stories above opinions. Upvotes are a tie-break, not a signal: many good posts have few upvotes. A vendor post is still evidence for the facts it states, such as a feature, a licence or an architecture, but not for its conclusion or its numbers. If the user gave a priority, decide on that first, and say plainly when no kept post addresses it.
+6. **Weigh the evidence and decide.** Count independent posts above adjacent ones and adjacent above vendor. Count recent posts above old ones, and migration stories above opinions. Upvotes are a tie-break, not a signal: many good posts have few upvotes. A vendor post is still evidence for the facts it states, such as a feature, a license or an architecture, but not for its conclusion or its numbers. If the user gave a priority, decide on that first, and say plainly when no kept post addresses it.
 
-   **Gate.** Give a verdict only if there are at least two kept Comparison or Migration posts and at least one of them is labelled plain **independent**. Otherwise do not give a verdict, and use the "Not enough" format below.
+   **Gate.** Give a verdict only if there are at least two kept Comparison or Migration posts and at least one of them is labeled plain **independent**. Otherwise do not give a verdict, and use the "Not enough" format below.
 
    **Confidence.** Mark the verdict **strong** only if at least one independent Comparison or Migration post is from the last two years and, when the user gave a priority, at least one non-vendor post addresses it. Otherwise mark it **weak** and say why in one line.
 

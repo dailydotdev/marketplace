@@ -81,7 +81,7 @@ When the user asks what is new (for one interest or all of them):
 6. **Let the day set the effort.** Dig deeper on busy topics; wrap up after a few angles come back empty. Before finishing, ask yourself: did I look beyond the feed and the tags?
 7. **Update memory**: add what you delivered to `deliveredPostIds` / `deliveredUrls`, set `lastRunAt`.
 
-## Judgement
+## Judgment
 
 - **Relevance to the brief is the bar.** Upvotes and comments only rank posts that already passed it.
 - **Age comes from `publishedAt`**, not `createdAt` (the share date). No date means not new.

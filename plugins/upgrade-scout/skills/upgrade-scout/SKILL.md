@@ -24,7 +24,7 @@ Each step lists the MCP tool first and the REST call after it.
 4. **Read the arguments.** For the 2 or 3 posts with the most `numComments`, call `getPostsByIdComments` with `limit` 20 (`GET /posts/{id}/comments?limit=20`). Production stories live in the comments.
 5. **Write the brief**, per library:
    - **Breaking changes and migration steps** reported, with the version they apply to
-   - **Gotchas** people hit after upgrading, especially anything about build tooling, types, runtime behaviour or performance
+   - **Gotchas** people hit after upgrading, especially anything about build tooling, types, runtime behavior or performance
    - **Verdict**: upgrade now, wait for a patch release, or needs a dedicated migration PR, with the reason
    - **Sources**: post titles linked to `commentsPermalink`, with upvotes and comments
    If the search found nothing substantive, say "no community signal yet" instead of padding.
