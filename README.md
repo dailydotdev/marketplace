@@ -41,6 +41,8 @@ it as you would with any other 3rd party code or prompt.
 
 ## License
 
-Each plugin is licensed by its author under the [MIT License](LICENSE). Authors
-grant this license when they submit a plugin on daily.dev, and the author is
-named in each plugin's `plugin.json`.
+Each plugin whose `plugin.json` has `"license": "MIT"` is licensed by its author
+under the [MIT License](LICENSE). Authors grant this license when they submit a
+plugin on daily.dev, and the author is named in each plugin's `plugin.json`. A
+few plugins were submitted before that term and have no `license` field yet:
+their authors keep all rights until they confirm the license.
