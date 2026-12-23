@@ -202,6 +202,22 @@
       "category": "community"
     },
     {
+      "name": "github-weekly-stack-digest",
+      "source": "plugins/github-weekly-stack-digest",
+      "description": "Generates a weekly digest of the most relevant daily.dev posts based on your repository’s actual tech stack and publishes it as a GitHub Discussion.",
+      "author": {
+        "name": "pedropietro"
+      },
+      "homepage": "https://daily.dev/marketplace/GMbfzOoUF",
+      "repository": "https://github.com/dailydotdev/marketplace",
+      "keywords": [
+        "daily.dev",
+        "dailydotdev",
+        "community"
+      ],
+      "category": "community"
+    },
+    {
       "name": "hot-take-drafter",
       "source": "plugins/hot-take-drafter",
       "description": "Finds the most-argued post on daily.dev this week, lays out both sides from the comment thread, and drafts three takes you could post: the contrarian, the synthesis and the sharp question. Spicy but fair, and you press send, not the agent.",

@@ -202,6 +202,22 @@
       "category": "community"
     },
     {
+      "name": "github-weekly-stack-digest",
+      "displayName": "GitHub Weekly Stack Digest",
+      "source": "./plugins/github-weekly-stack-digest",
+      "description": "Generates a weekly digest of the most relevant daily.dev posts based on your repository’s actual tech stack and publishes it as a GitHub Discussion.",
+      "author": {
+        "name": "pedropietro"
+      },
+      "homepage": "https://daily.dev/marketplace/GMbfzOoUF",
+      "keywords": [
+        "daily.dev",
+        "dailydotdev",
+        "community"
+      ],
+      "category": "community"
+    },
+    {
       "name": "hot-take-drafter",
       "displayName": "Hot Take Drafter",
       "source": "./plugins/hot-take-drafter",
