@@ -1,0 +1,16 @@
+{
+  "name": "pager-drill",
+  "description": "Turn a daily.dev outage report into a three-round on-call drill. Ask for logs, test your theory and choose a fix. Then see how your decisions compare with the original incident.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ragu"
+  },
+  "homepage": "https://daily.dev/marketplace/EHD6wMLCT",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ]
+}

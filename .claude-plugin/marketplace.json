@@ -282,6 +282,22 @@
       "category": "community"
     },
     {
+      "name": "pager-drill",
+      "displayName": "Pager Drill",
+      "source": "./plugins/pager-drill",
+      "description": "Turn a daily.dev outage report into a three-round on-call drill. Ask for logs, test your theory and choose a fix. Then see how your decisions compare with the original incident.",
+      "author": {
+        "name": "ragu"
+      },
+      "homepage": "https://daily.dev/marketplace/EHD6wMLCT",
+      "keywords": [
+        "daily.dev",
+        "dailydotdev",
+        "community"
+      ],
+      "category": "community"
+    },
+    {
       "name": "profile-autofill",
       "displayName": "Profile Autofill",
       "source": "./plugins/profile-autofill",
