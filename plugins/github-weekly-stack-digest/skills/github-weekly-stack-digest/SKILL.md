@@ -58,3 +58,14 @@ Automatic digest based on this repository’s dependencies and the most relevant
 
 ---
 *Generated automatically · Configure via `.dailydev-digest.yml` · Powered by daily.dev*
+```
+
+## Rules
+- Use only real data returned by the daily.dev API. Never invent posts or summaries.
+- Always include the original post link.
+- Respect `.dailydev-digest.yml` in the repository root when it exists (max_posts, categories, lookback_days, ignore_dev_dependencies, etc.).
+- If there are fewer than 3 relevant posts, clearly state that in the digest.
+- Prefer updating the current week’s Discussion instead of creating a new one when `update_existing: true`.
+
+## Optional configuration
+If `.dailydev-digest.yml` exists in the root, read and apply its scheduling, category, limit, and mention options.
