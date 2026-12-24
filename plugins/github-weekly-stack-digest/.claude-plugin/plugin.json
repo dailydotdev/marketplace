@@ -1,0 +1,16 @@
+{
+  "name": "github-weekly-stack-digest",
+  "description": "Generates a weekly digest of the most relevant daily.dev posts based on your repository’s actual tech stack and publishes it as a GitHub Discussion.",
+  "version": "1.0.0",
+  "author": {
+    "name": "pedropietro"
+  },
+  "homepage": "https://daily.dev/marketplace/GMbfzOoUF",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ]
+}

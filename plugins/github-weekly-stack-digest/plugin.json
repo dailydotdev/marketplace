@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "github-weekly-stack-digest",
+  "version": "1.0.0",
+  "description": "Generates a weekly digest of the most relevant daily.dev posts based on your repository’s actual tech stack and publishes it as a GitHub Discussion.",
+  "author": {
+    "name": "pedropietro"
+  },
+  "homepage": "https://daily.dev/marketplace/GMbfzOoUF",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "GitHub Weekly Stack Digest",
+        "shortDescription": "Generates a weekly digest...",
+        "longDescription": "Generates a weekly digest of the most relevant daily.dev posts based on your repository’s actual tech stack and publishes it as a GitHub Discussion.",
+        "developerName": "pedropietro",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://daily.dev/marketplace/GMbfzOoUF"
+      }
+    }
+  }
+}

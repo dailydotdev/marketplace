@@ -149,6 +149,18 @@
       "category": "Productivity"
     },
     {
+      "name": "github-weekly-stack-digest",
+      "source": {
+        "source": "local",
+        "path": "./plugins/github-weekly-stack-digest"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "hot-take-drafter",
       "source": {
         "source": "local",
