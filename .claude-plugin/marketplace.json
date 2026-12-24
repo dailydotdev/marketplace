@@ -282,6 +282,22 @@
       "category": "community"
     },
     {
+      "name": "post-pulse",
+      "displayName": "Post Pulse",
+      "source": "./plugins/post-pulse",
+      "description": "For people who post on daily.dev. See how your recent posts did, what commenters agree on, push back on and ask, and which comments still wait for your reply, each with a link. Read-only: you do the replying.",
+      "author": {
+        "name": "markozakrajsekgeozs"
+      },
+      "homepage": "https://daily.dev/marketplace/EQrUqH9Ll",
+      "keywords": [
+        "daily.dev",
+        "dailydotdev",
+        "community"
+      ],
+      "category": "community"
+    },
+    {
       "name": "profile-autofill",
       "displayName": "Profile Autofill",
       "source": "./plugins/profile-autofill",
