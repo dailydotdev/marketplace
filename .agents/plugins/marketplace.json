@@ -209,6 +209,18 @@
       "category": "Productivity"
     },
     {
+      "name": "post-pulse",
+      "source": {
+        "source": "local",
+        "path": "./plugins/post-pulse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "profile-autofill",
       "source": {
         "source": "local",
