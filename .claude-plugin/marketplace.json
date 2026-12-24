@@ -154,6 +154,22 @@
       "category": "community"
     },
     {
+      "name": "dev-wrapped-2026",
+      "displayName": "Dev Wrapped 2026",
+      "source": "./plugins/dev-wrapped-2026",
+      "description": "Turn your private daily.dev reading history into a year-in-review: top topics, sources, a reading heatmap, and monthly trends. Runs locally, no extra account, no AI API key.",
+      "author": {
+        "name": "shinbaxu"
+      },
+      "homepage": "https://daily.dev/marketplace/j5Imja2AG",
+      "keywords": [
+        "daily.dev",
+        "dailydotdev",
+        "community"
+      ],
+      "category": "community"
+    },
+    {
       "name": "discord-dm-digest",
       "displayName": "daily.dev Digest by Discord DM",
       "source": "./plugins/discord-dm-digest",
