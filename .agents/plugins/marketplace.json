@@ -257,6 +257,18 @@
       "category": "Productivity"
     },
     {
+      "name": "squad-pulse",
+      "source": {
+        "source": "local",
+        "path": "./plugins/squad-pulse"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "stack-sync",
       "source": {
         "source": "local",
