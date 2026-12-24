@@ -1,0 +1,16 @@
+{
+  "name": "squad-pulse",
+  "description": "A weekly briefing for Squad admins and moderators: the posts waiting for review with a call on each, the questions nobody on your team has answered, and how impressions moved against last week. It moderates only the posts you name.",
+  "version": "1.0.0",
+  "author": {
+    "name": "jeanclaudegeagea"
+  },
+  "homepage": "https://daily.dev/marketplace/BKiDoHx68",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ]
+}

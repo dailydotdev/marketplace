@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "squad-pulse",
+  "version": "1.0.0",
+  "description": "A weekly briefing for Squad admins and moderators: the posts waiting for review with a call on each, the questions nobody on your team has answered, and how impressions moved against last week. It moderates only the posts you name.",
+  "author": {
+    "name": "jeanclaudegeagea"
+  },
+  "homepage": "https://daily.dev/marketplace/BKiDoHx68",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Squad Pulse",
+        "shortDescription": "A weekly briefing for...",
+        "longDescription": "A weekly briefing for Squad admins and moderators: the posts waiting for review with a call on each, the questions nobody on your team has answered, and how impressions moved against last week. It moderates only the posts you name.",
+        "developerName": "jeanclaudegeagea",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://daily.dev/marketplace/BKiDoHx68"
+      }
+    }
+  }
+}
