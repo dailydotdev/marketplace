@@ -1,0 +1,16 @@
+{
+  "name": "dotnet-upgrade-radar",
+  "description": "Reads the .NET project files in your repo, then searches daily.dev for recent breaking changes, migration guides, security advisories and discussions about that exact stack. Returns a short upgrade brief with links. Read-only, 3 to 6 requests per run.",
+  "version": "1.0.0",
+  "author": {
+    "name": "shmuelior"
+  },
+  "homepage": "https://daily.dev/marketplace/Cmz2GBznh",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ]
+}

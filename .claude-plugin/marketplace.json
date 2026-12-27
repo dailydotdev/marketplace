@@ -170,6 +170,22 @@
       "category": "community"
     },
     {
+      "name": "dotnet-upgrade-radar",
+      "displayName": ".NET Upgrade & Stack Radar",
+      "source": "./plugins/dotnet-upgrade-radar",
+      "description": "Reads the .NET project files in your repo, then searches daily.dev for recent breaking changes, migration guides, security advisories and discussions about that exact stack. Returns a short upgrade brief with links. Read-only, 3 to 6 requests per run.",
+      "author": {
+        "name": "shmuelior"
+      },
+      "homepage": "https://daily.dev/marketplace/Cmz2GBznh",
+      "keywords": [
+        "daily.dev",
+        "dailydotdev",
+        "community"
+      ],
+      "category": "community"
+    },
+    {
       "name": "feed-builder",
       "displayName": "Feed Builder",
       "source": "./plugins/feed-builder",
