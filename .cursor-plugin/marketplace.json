@@ -74,6 +74,22 @@
       "category": "community"
     },
     {
+      "name": "bookmark-to-build",
+      "source": "plugins/bookmark-to-build",
+      "description": "Turn your daily.dev bookmarks into hands-on learning experiences. Bookmark-to-Build organizes saved articles into learning paths, creates practical coding challenges, tests your understanding, and helps you turn what you read into skills you can actually use.",
+      "author": {
+        "name": "hadilbenabdallah"
+      },
+      "homepage": "https://daily.dev/marketplace/Kug8BzNXd",
+      "repository": "https://github.com/dailydotdev/marketplace",
+      "keywords": [
+        "daily.dev",
+        "dailydotdev",
+        "community"
+      ],
+      "category": "community"
+    },
+    {
       "name": "bookmarks-roulette",
       "source": "plugins/bookmarks-roulette",
       "description": "Your bookmarks pile up and rot. Spin the cylinder and one forgotten bookmark comes up: spare it and go read it, or pull the trigger and it's deleted from daily.dev for good. Try the demo first, no account needed.",

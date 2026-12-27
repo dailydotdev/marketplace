@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bookmark-to-build",
+  "version": "1.0.0",
+  "description": "Turn your daily.dev bookmarks into hands-on learning experiences. Bookmark-to-Build organizes saved articles into learning paths, creates practical coding challenges, tests your understanding, and helps you turn what you read into skills you can actually use.",
+  "author": {
+    "name": "hadilbenabdallah"
+  },
+  "homepage": "https://daily.dev/marketplace/Kug8BzNXd",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Bookmark-to-Build",
+        "shortDescription": "Turn your daily.dev...",
+        "longDescription": "Turn your daily.dev bookmarks into hands-on learning experiences. Bookmark-to-Build organizes saved articles into learning paths, creates practical coding challenges, tests your understanding, and helps you turn what you read into skills you can actually use.",
+        "developerName": "hadilbenabdallah",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://daily.dev/marketplace/Kug8BzNXd"
+      }
+    }
+  }
+}
