@@ -346,6 +346,22 @@
       "category": "community"
     },
     {
+      "name": "squad-pulse",
+      "displayName": "Squad Pulse",
+      "source": "./plugins/squad-pulse",
+      "description": "A weekly briefing for Squad admins and moderators: the posts waiting for review with a call on each, the questions nobody on your team has answered, and how impressions moved against last week. It moderates only the posts you name.",
+      "author": {
+        "name": "jeanclaudegeagea"
+      },
+      "homepage": "https://daily.dev/marketplace/BKiDoHx68",
+      "keywords": [
+        "daily.dev",
+        "dailydotdev",
+        "community"
+      ],
+      "category": "community"
+    },
+    {
       "name": "stack-sync",
       "displayName": "Stack Sync",
       "source": "./plugins/stack-sync",
