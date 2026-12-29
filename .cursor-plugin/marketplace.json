@@ -42,6 +42,22 @@
       "category": "community"
     },
     {
+      "name": "bookmark-filer",
+      "source": "plugins/bookmark-filer",
+      "description": "Requires daily.dev Plus. Files the pile in your daily.dev Quick saves into bookmark folders. Your agent reads every bookmark, proposes a few folders from what you actually save, and moves posts only after you say yes, with an undo list.",
+      "author": {
+        "name": "tsquareweb"
+      },
+      "homepage": "https://daily.dev/marketplace/3N6ozY8ya",
+      "repository": "https://github.com/dailydotdev/marketplace",
+      "keywords": [
+        "daily.dev",
+        "dailydotdev",
+        "community"
+      ],
+      "category": "community"
+    },
+    {
       "name": "bookmark-lab",
       "source": "plugins/bookmark-lab",
       "description": "Turn your daily.dev bookmarks into hands-on practice. Pick an article and get a focused coding exercise, clear success checks, and feedback on your solution.",
