@@ -1,0 +1,16 @@
+{
+  "name": "post-pulse",
+  "description": "For people who post on daily.dev. See how your recent posts did, what commenters agree on, push back on and ask, and which comments still wait for your reply, each with a link. Read-only: you do the replying.",
+  "version": "1.0.0",
+  "author": {
+    "name": "markozakrajsekgeozs"
+  },
+  "homepage": "https://daily.dev/marketplace/EQrUqH9Ll",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ]
+}

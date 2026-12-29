@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "post-pulse",
+  "version": "1.0.0",
+  "description": "For people who post on daily.dev. See how your recent posts did, what commenters agree on, push back on and ask, and which comments still wait for your reply, each with a link. Read-only: you do the replying.",
+  "author": {
+    "name": "markozakrajsekgeozs"
+  },
+  "homepage": "https://daily.dev/marketplace/EQrUqH9Ll",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Post Pulse",
+        "shortDescription": "For people who post on...",
+        "longDescription": "For people who post on daily.dev. See how your recent posts did, what commenters agree on, push back on and ask, and which comments still wait for your reply, each with a link. Read-only: you do the replying.",
+        "developerName": "markozakrajsekgeozs",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://daily.dev/marketplace/EQrUqH9Ll"
+      }
+    }
+  }
+}

@@ -282,6 +282,22 @@
       "category": "community"
     },
     {
+      "name": "post-pulse",
+      "source": "plugins/post-pulse",
+      "description": "For people who post on daily.dev. See how your recent posts did, what commenters agree on, push back on and ask, and which comments still wait for your reply, each with a link. Read-only: you do the replying.",
+      "author": {
+        "name": "markozakrajsekgeozs"
+      },
+      "homepage": "https://daily.dev/marketplace/EQrUqH9Ll",
+      "repository": "https://github.com/dailydotdev/marketplace",
+      "keywords": [
+        "daily.dev",
+        "dailydotdev",
+        "community"
+      ],
+      "category": "community"
+    },
+    {
       "name": "profile-autofill",
       "source": "plugins/profile-autofill",
       "description": "Paste your CV, LinkedIn export or a short career summary and your agent fills in your daily.dev work history, education, projects, certifications and tech stack. You approve the plan first; nothing is invented and nothing existing is overwritten.",
