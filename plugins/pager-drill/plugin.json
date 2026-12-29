@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pager-drill",
+  "version": "1.0.0",
+  "description": "Turn a daily.dev outage report into a three-round on-call drill. Ask for logs, test your theory and choose a fix. Then see how your decisions compare with the original incident.",
+  "author": {
+    "name": "ragu"
+  },
+  "homepage": "https://daily.dev/marketplace/EHD6wMLCT",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Pager Drill",
+        "shortDescription": "Turn a daily.dev outage...",
+        "longDescription": "Turn a daily.dev outage report into a three-round on-call drill. Ask for logs, test your theory and choose a fix. Then see how your decisions compare with the original incident.",
+        "developerName": "ragu",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://daily.dev/marketplace/EHD6wMLCT"
+      }
+    }
+  }
+}

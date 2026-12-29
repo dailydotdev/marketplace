@@ -209,6 +209,18 @@
       "category": "Productivity"
     },
     {
+      "name": "pager-drill",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pager-drill"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
       "name": "profile-autofill",
       "source": {
         "source": "local",
