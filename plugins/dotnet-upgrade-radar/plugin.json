@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dotnet-upgrade-radar",
+  "version": "1.0.0",
+  "description": "Reads the .NET project files in your repo, then searches daily.dev for recent breaking changes, migration guides, security advisories and discussions about that exact stack. Returns a short upgrade brief with links. Read-only, 3 to 6 requests per run.",
+  "author": {
+    "name": "shmuelior"
+  },
+  "homepage": "https://daily.dev/marketplace/Cmz2GBznh",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": ".NET Upgrade & Stack Radar",
+        "shortDescription": "Reads the .NET project...",
+        "longDescription": "Reads the .NET project files in your repo, then searches daily.dev for recent breaking changes, migration guides, security advisories and discussions about that exact stack. Returns a short upgrade brief with links. Read-only, 3 to 6 requests per run.",
+        "developerName": "shmuelior",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://daily.dev/marketplace/Cmz2GBznh"
+      }
+    }
+  }
+}
