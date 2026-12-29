@@ -154,6 +154,22 @@
       "category": "community"
     },
     {
+      "name": "daily-feed-summary",
+      "source": "plugins/daily-feed-summary",
+      "description": "Get a concise summary of your personalized daily.dev For You feed, with the main themes, the best posts to read, and links back to every source.",
+      "author": {
+        "name": "scorfix"
+      },
+      "homepage": "https://daily.dev/marketplace/A0VZJGs0w",
+      "repository": "https://github.com/dailydotdev/marketplace",
+      "keywords": [
+        "daily.dev",
+        "dailydotdev",
+        "community"
+      ],
+      "category": "community"
+    },
+    {
       "name": "discord-dm-digest",
       "source": "plugins/discord-dm-digest",
       "description": "Get your own daily.dev digest as a Discord DM: new posts from your For You feed, the popular feed or one of your custom feeds, at the time and days you choose. Each member uses their own account.",
