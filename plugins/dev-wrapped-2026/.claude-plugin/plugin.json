@@ -1,0 +1,16 @@
+{
+  "name": "dev-wrapped-2026",
+  "description": "Turn your private daily.dev reading history into a year-in-review: top topics, sources, a reading heatmap, and monthly trends. Runs locally, no extra account, no AI API key.",
+  "version": "1.0.0",
+  "author": {
+    "name": "shinbaxu"
+  },
+  "homepage": "https://daily.dev/marketplace/j5Imja2AG",
+  "repository": "https://github.com/dailydotdev/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "daily.dev",
+    "dailydotdev",
+    "community"
+  ]
+}
